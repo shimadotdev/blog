@@ -2,3 +2,6 @@
 	path = shimadotdev/public
 	url = git@github.com:shimadotdev/shimadotdev.github.io.git
 	branch = main
+[submodule "shimadotdev/themes/hugo-paper"]
+	path = shimadotdev/themes/hugo-paper
+	url = https://github.com/nanxiaobei/hugo-paper.git
