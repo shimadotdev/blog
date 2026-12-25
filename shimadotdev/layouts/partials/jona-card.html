@@ -7,7 +7,7 @@
   .jona-btn { display: inline-block; margin-top: 1.25rem; padding: .5rem 1.5rem; border-radius: 2rem; background: #fff; color: #3d25a8; }
   .jona-btn:hover { text-decoration: underline; }
   .jona-row { display: flex; justify-content: center; margin: 1rem .25rem 0; }
-  .jona-row img { width: 21.5%; min-width: 0; height: auto; margin: 0 -1%; }
+  .jona-row img { width: 19%; min-width: 0; height: auto; margin: 0 -1.25%; }
   .jona-row img:nth-child(odd) { transform: translateY(14%) rotate(-3deg); }
   .jona-row img:nth-child(even) { transform: translateY(9%) rotate(3deg); }
 </style>
@@ -19,7 +19,7 @@
       <a class="jona-btn" href="https://stickers.shima.dev/">Get the stickers</a>
     </div>
     <div class="jona-row" aria-hidden="true">
-      {{ range slice "02-laughing" "12-sunglasses" "16-popcorn" "15-laptop" "01-love" }}{{ with resources.Get (printf "jona/%s.webp" .) }}{{ with .Resize "320x webp q85" }}<img src="{{ .Permalink }}" width="320" height="320" alt="" />{{ end }}{{ end }}{{ end }}
+      {{ range slice "jona/15-laptop" "drama-queen/03-sobbing" "jona/16-popcorn" "drama-queen/17-spa-mask" "jona/06-kiss" "drama-queen/08-angry" }}{{ with resources.Get (printf "%s.webp" .) }}{{ with .Resize "320x webp q85" }}<img src="{{ .Permalink }}" width="320" height="320" alt="" />{{ end }}{{ end }}{{ end }}
     </div>
   </section>
 </div>
